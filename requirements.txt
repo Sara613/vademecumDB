@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────────────────────
+# requirements.txt — Lista de librerías que necesita el proyecto
+#
+# Para instalarlas todas de una vez, ejecuta en la terminal:
+#   pip install -r requirements.txt
+#
+# ¿Qué hace cada una?
+#   flask           → El framework web con el que creamos el servidor y las rutas
+#   flask-cors      → Permite que otros orígenes (como Postman o un frontend) hagan peticiones
+#   flask-sqlalchemy → Integración de SQLAlchemy con Flask
+#   sqlalchemy      → El ORM: nos permite definir tablas como clases Python y hacer consultas sin SQL puro
+#   psycopg2-binary → El "puente" entre Python y PostgreSQL (driver de conexión)
+#   python-dotenv   → Lee el archivo .env y carga las variables de entorno
+# ─────────────────────────────────────────────────────────────
+flask==3.1.0
+flask-cors==5.0.0
+flask-sqlalchemy==3.1.1
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+python-dotenv==1.0.1

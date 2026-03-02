@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────────
+# .gitignore — Le dice a Git qué archivos NO subir a GitHub
+# ─────────────────────────────────────────────────────────────
+
+# El .env contiene contraseñas → NUNCA debe subirse a GitHub
+.env
+
+# El entorno virtual pesa mucho y se regenera con requirements.txt
+.venv/
+venv/
+env/
+
+# Archivos de caché que Python genera automáticamente
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos del sistema operativo
+.DS_Store         # macOS
+Thumbs.db         # Windows
+
+# Archivos de editores de código
+.idea/
+.vscode/
+*.egg-info/
